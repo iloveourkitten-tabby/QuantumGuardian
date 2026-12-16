@@ -4,7 +4,7 @@
 
 An interactive quantum security learning game with a voice-first tutoring vision, personalised AI assessment, and adaptive learning missions. Built for children and young learners, especially those who may not have access to specialist tuition.
 
-[Play the live demo](https://yunyoung-stewartncc--quantum-guardian-web.us-east.modal.run) · [System architecture](ARCHITECTURE.md) · [Two-minute demo script](DEMO_SCRIPT.md)
+[Play the live demo](https://yunyoung-stewartncc--quantum-guardian-web.us-east.modal.run) · [System architecture](ARCHITECTURE.md) · [Two-minute demo script](DEMO_SCRIPT.md) 
 [Watch the Interactive Voice AI Demonstration](https://www.loom.com/share/11396e539e9143ac9e43d49c81877cb4)
 
 
