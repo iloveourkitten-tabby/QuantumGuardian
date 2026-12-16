@@ -1,0 +1,22 @@
+# Private credentials and local configuration
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+# The independently maintained conversational voice server is never published.
+voice-server/
+**/voice-server/
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+test/shots*/
+.DS_Store
+*.zip
